@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510160190342",
+    "project_id": "datkham-c331e",
+    "storage_bucket": "datkham-c331e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510160190342:android:971817963168bca7618a07",
+        "android_client_info": {
+          "package_name": "com.example.datkham"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmx_3s8y3-JCDvNi7DhOzS1NpDd7fE2sA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

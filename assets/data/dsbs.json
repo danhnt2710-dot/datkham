@@ -1,0 +1,487 @@
+[
+  {
+    "name": "Dương Thanh Tùng",
+    "title": "TS BS.",
+    "department": "Ngoại Thần Kinh",
+    "schedule": [
+      "Thứ 4",
+      "Thứ 5"
+    ]
+  },
+  {
+    "name": "Phạm Duy Tân",
+    "title": "BS CK2.",
+    "department": "Ngoại Thần Kinh",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Bùi Huy Tuấn",
+    "title": "BS.",
+    "department": "Ngoại Thần Kinh",
+    "schedule": [
+      "Thứ 5"
+    ]
+  },
+  {
+    "name": "Nguyễn Trường Hoàng Công",
+    "title": "BS.",
+    "department": "Ngoại Thần Kinh",
+    "schedule": [
+      "Thứ 3"
+    ]
+  },
+  {
+    "name": "Phạm Trung Chính",
+    "title": "BS CK1.",
+    "department": "Ngoại Thần Kinh",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 4",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Sơn Hùng Phong",
+    "title": "BS.",
+    "department": "Ngoại Thần Kinh",
+    "schedule": [
+      "Thứ 3",
+      "Thứ 5",
+      "Thứ 7"
+    ]
+  },
+  {
+    "name": "Trần Hoài Dạ Vĩnh",
+    "title": "BS CK1.",
+    "department": "Ngoại Thần Kinh",
+    "schedule": [
+      "Thứ 4"
+    ]
+  },
+  {
+    "name": "Trịnh Xuân Hậu",
+    "title": "BS CK1.",
+    "department": "Ngoại Thần Kinh",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Võ Hồng Minh Công",
+    "title": "TS BS.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5"
+    ]
+  },
+  {
+    "name": "Nguyễn Ngọc Tường Vy",
+    "title": "ThS BS.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "CN"
+    ]
+  },
+  {
+    "name": "Trần Thị Thu Cúc",
+    "title": "BS CK2.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Lê Hà Xuân Sơn",
+    "title": "BS CK2.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Vũ Quốc Bảo",
+    "title": "BS CK2.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 5"
+    ]
+  },
+  {
+    "name": "Tô Lê Na",
+    "title": "BS CK2.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 3",
+      "Thứ 4"
+    ]
+  },
+  {
+    "name": "Nguyễn Thị Huyền Trâm",
+    "title": "BS CK2.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 6",
+      "Thứ 7"
+    ]
+  },
+  {
+    "name": "Trần Xuân Linh",
+    "title": "BS CK2.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Lê Thị Kim Lý",
+    "title": "BS CK2.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 7",
+      "CN"
+    ]
+  },
+  {
+    "name": "Bùi Nguyễn Lan Khanh",
+    "title": "BS.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Chung Mỹ Ngọc",
+    "title": "ThS BS.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 3"
+    ]
+  },
+  {
+    "name": "Đặng Nam Long",
+    "title": "BS.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4"
+    ]
+  },
+  {
+    "name": "Lê Tuấn Kiệt",
+    "title": "BS.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6",
+      "Thứ 7"
+    ]
+  },
+  {
+    "name": "Nguyễn Huy Hoàng",
+    "title": "BS.",
+    "department": "Nội Tiêu Hóa",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Nguyễn Hoàng Hải",
+    "title": "PGS.TS.BS",
+    "department": "Nội Tim Mạch",
+    "schedule": [
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Châu Đỗ Trường Sơn",
+    "title": "TS BS.",
+    "department": "Tim Mạch Can Thiệp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Nguyễn Đình Luân",
+    "title": "TS BS.",
+    "department": "Tim Mạch Can Thiệp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Đoàn Hữu Huy",
+    "title": "BS CK2.",
+    "department": "Tim Mạch Can Thiệp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Trần Minh Hiền",
+    "title": "BS CK2.",
+    "department": "Tim Mạch Can Thiệp",
+    "schedule": [
+      "Thứ 3",
+      "Thứ 5"
+    ]
+  },
+  {
+    "name": "Bùi Trần Kính",
+    "title": "BS.",
+    "department": "Tim Mạch Can Thiệp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Lê Mạnh Thông",
+    "title": "ThS BS.",
+    "department": "Tim Mạch Can Thiệp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Nguyễn Đình Đạt",
+    "title": "ThS BS.",
+    "department": "Tim Mạch Can Thiệp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Phan Tiến Hóa",
+    "title": "ThS BS.",
+    "department": "Tim Mạch Can Thiệp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Giang Minh Nhật",
+    "title": "TS BS.",
+    "department": "Hồi Sức Tim Mạch",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Huỳnh Trung Tín",
+    "title": "ThS BS.",
+    "department": "Hồi Sức Tim Mạch",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 6",
+      "Thứ 7"
+    ]
+  },
+  {
+    "name": "Trần Kim Hoa",
+    "title": "ThS BS.",
+    "department": "Hồi Sức Tim Mạch",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6",
+      "CN"
+    ]
+  },
+  {
+    "name": "Trần Thị Ngọc Mỹ",
+    "title": "ThS BS.",
+    "department": "Hồi Sức Tim Mạch",
+    "schedule": [
+      "Thứ 3",
+      "Thứ 5"
+    ]
+  },
+  {
+    "name": "Võ Văn Trắng",
+    "title": "ThS BS.",
+    "department": "Hồi Sức Tim Mạch",
+    "schedule": [
+      "Thứ 3",
+      "Thứ 4"
+    ]
+  },
+  {
+    "name": "Mai Phan Tường Anh",
+    "title": "PGS.TS.BS",
+    "department": "Ngoại Tiêu Hóa - Hậu Môn - Trực Tràng",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Đỗ Thị Thu Phương",
+    "title": "ThS BS.",
+    "department": "Ngoại Tiêu Hóa - Hậu Môn - Trực Tràng",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Võ Văn Tân",
+    "title": "TS BS.",
+    "department": "Nội Thần Kinh",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Trịnh Thanh Phương",
+    "title": "BS CK2.",
+    "department": "Nội Thần Kinh",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6",
+      "Thứ 7"
+    ]
+  },
+  {
+    "name": "Bùi Minh Thành",
+    "title": "TS BS.",
+    "department": "Phẫu Thuật Tim",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Tiêu Chí Đức",
+    "title": "TS BS.",
+    "department": "Khám Tổng hợp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 3",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Nguyễn Thị Minh Huyền",
+    "title": "BS CK2.",
+    "department": "Sản Phụ Khoa",
+    "schedule": [
+      "Thứ 4",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Đỗ Như Quân",
+    "title": "BS.",
+    "department": "Khám Tổng hợp",
+    "schedule": [
+      "Thứ 3"
+    ]
+  },
+  {
+    "name": "Phạm Ngọc Quốc Mỹ",
+    "title": "BS.",
+    "department": "Nội Cơ Xương Khớp",
+    "schedule": [
+      "Thứ 2",
+      "Thứ 4",
+      "Thứ 5",
+      "Thứ 6"
+    ]
+  },
+  {
+    "name": "Trần Quốc Sử",
+    "title": "BS.",
+    "department": "Khám Tổng hợp",
+    "schedule": [
+      "Thứ 4",
+      "Thứ 6"
+    ]
+  }
+]

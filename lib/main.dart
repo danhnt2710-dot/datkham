@@ -1,0 +1,70 @@
+import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
+import 'features/home/seed_data.dart';
+import 'firebase_options.dart';
+import 'main_screen.dart';
+import 'features/auth/login.dart';
+import 'features/home/main.dart';
+import 'features/home/notification_service.dart';
+
+void main() async {
+
+  WidgetsFlutterBinding.ensureInitialized();
+  //await NotificationService().initNotification();
+
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+  await SeedData.seedAll();
+  await dotenv.load(fileName: ".env");
+
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+
+    return MaterialApp(
+
+      debugShowCheckedModeBanner: false,
+
+      home: StreamBuilder<User?>(
+
+        stream: FirebaseAuth.instance.authStateChanges(),
+
+        builder: (context, snapshot) {
+
+          print("USER = ${snapshot.data?.uid}");
+
+          if (snapshot.connectionState ==
+              ConnectionState.waiting) {
+
+            return const Scaffold(
+              body: Center(
+                child: CircularProgressIndicator(),
+              ),
+            );
+          }
+
+          if (snapshot.hasData) {
+
+            print("HOME");
+
+            return const MainScreen();
+          }
+
+          print("LOGIN");
+
+          return const LoginScreen();
+        },
+      ),
+    );
+  }
+
+}
